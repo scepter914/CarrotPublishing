@@ -2,9 +2,9 @@
 
 - [Booth](https://scepter914.booth.pm/) にて販売中
 
-# 技術同人誌
-## AI時代における個人wiki駆動開発のススメ
-### AI時代における個人wiki駆動開発のススメ Vol.1 〜基本編〜
+## 技術同人誌
+### AI時代における個人wiki駆動開発のススメ
+#### AI時代における個人wiki駆動開発のススメ Vol.1 〜基本編〜
 
 <p>
 <img src="fig/wiki_driven_development/wiki_1_cover.png" width="160">
@@ -42,7 +42,7 @@ AIは調査や実装の強力な補助になりますが、前提や過去の試
   - 2026 年 6 月 11 日 初版第 1 刷
   - 2026 年 11 月 1 日 初版第 2 刷
 
-### AI時代における個人wiki駆動開発のススメ Vol.2 〜発展編〜
+#### AI時代における個人wiki駆動開発のススメ Vol.2 〜発展編〜
 
 <p>
 <img src="fig/wiki_driven_development/wiki_2_cover.png" width="160">
@@ -84,7 +84,7 @@ Vol.1を気に入って次のステップへ進みたい方はもちろん、自
 
 ---
 
-## Agent活用例 (2026/11 ver)
+### Agent活用例 (2026/11 ver)
 
 <p>
 <img src="fig/agent_design_202611/main_cover.png" width="160">
@@ -131,7 +131,7 @@ Agentを「柔軟だが毎回同じ結果が出る保証はない3Dプリンタ�
 
 ---
 
-## オープンフレームを使った自作PC勢向けデスクトップPCの海外輸送
+### オープンフレームを使った自作PC勢向けデスクトップPCの海外輸送
 
 <p>
 <img src="fig/desktop_pc_transportation/01_cover.png" width="160">
@@ -155,8 +155,8 @@ Agentを「柔軟だが毎回同じ結果が出る保証はない3Dプリンタ�
 
 ---
 
-# 旅行記
-## 「競走馬名の由来を訪ねて Vol.1 レガレイラの（馬名の）軌跡を辿ってみた 〜レガレイラ宮殿、ロカ岬＠ポルトガル〜」
+## 旅行記
+### 「競走馬名の由来を訪ねて Vol.1 レガレイラの（馬名の）軌跡を辿ってみた 〜レガレイラ宮殿、ロカ岬＠ポルトガル〜」
 
 <p>
 <img src="fig/regaleira/01_cover.png" width="160">
@@ -183,7 +183,7 @@ Agentを「柔軟だが毎回同じ結果が出る保証はない3Dプリンタ�
 
 ---
 
-## ガイランゲルフィヨルドとソグネフィヨルドを巡る弾丸旅
+### ガイランゲルフィヨルドとソグネフィヨルドを巡る弾丸旅
 
 （Sprinting the Fjords: Geiranger & Sogne）
 
